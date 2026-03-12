@@ -5,6 +5,7 @@ export const ROLES = {
   ADMIN: "admin",
   USER: "user",
   OWNER: "owner",
+
 };
 
 export const User = sequelize.define("User", {
