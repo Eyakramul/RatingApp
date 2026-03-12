@@ -1,6 +1,6 @@
 # Store Ratings (Express + React + MySQL)
 
-This is a friendly, minimal implementation "Rating application".
+This is a friendly, minimal implementation "Rating application". 
 
 ## Run everything
 1) Backend
